@@ -2,10 +2,10 @@
   "id": "kingmaker-4x",
   "title": "Kingmaker 4X",
   "description": "A custom Pathfinder Kingmaker kingdom-management dashboard for 4X-style realm play.",
-  "version": "0.11.5",
+  "version": "0.11.7",
   "url": "https://github.com/Sagebilsland/kingmaker-4x-releases",
   "manifest": "https://github.com/Sagebilsland/kingmaker-4x-releases/releases/latest/download/module.json",
-  "download": "https://github.com/Sagebilsland/kingmaker-4x-releases/releases/download/v0.11.5/kingmaker-4x.zip",
+  "download": "https://github.com/Sagebilsland/kingmaker-4x-releases/releases/download/v0.11.7/kingmaker-4x.zip",
   "readme": "https://github.com/Sagebilsland/kingmaker-4x-releases#readme",
   "changelog": "https://github.com/Sagebilsland/kingmaker-4x-releases/releases",
   "authors": [
