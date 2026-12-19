@@ -11,4 +11,3 @@ https://github.com/Sagebilsland/kingmaker-4x-releases/releases/latest/download/m
 Future versions can be installed with Foundry's normal **Check for Update** control.
 
 Kingmaker 4X is an independent project and is not affiliated with or endorsed by Foundry Gaming LLC or Paizo Inc. No open-source license is granted by this distribution repository.
-
